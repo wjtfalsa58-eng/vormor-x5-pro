@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101418"
+    android:padding="6dp">
+
+    <Spinner
+        android:id="@+id/modelSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A2028" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:id="@+id/output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#E6EDF3"
+            android:textSize="14sp"
+            android:textIsSelectable="true"
+            android:text="点「语音」说话，或输入文字点「发送」。\n选 SmolVLM 后可点「看图」。\n" />
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp">
+
+        <EditText
+            android:id="@+id/input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="输入问题"
+            android:textColor="#E6EDF3"
+            android:textColorHint="#6E7681"
+            android:textSize="14sp"
+            android:maxLines="2" />
+
+        <Button android:id="@+id/voice" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="语音" />
+        <Button android:id="@+id/send" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="发送" />
+        <Button android:id="@+id/vision" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="看图" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/speed"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#58A6FF"
+        android:textSize="12sp"
+        android:text="输出速度：--" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#7D8590"
+        android:textSize="11sp"
+        android:text="就绪" />
+</LinearLayout>
