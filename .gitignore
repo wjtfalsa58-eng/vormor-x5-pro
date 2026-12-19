@@ -1,0 +1,14 @@
+# local build output
+out/
+*.apk
+*.idsig
+*.log
+debug.keystore
+
+# third-party engine binaries (see docs/BUILDING.md)
+apps/qwenpen/assets/llama-cli
+apps/qwenpen/assets/llama-mtmd-cli
+
+# OS
+.DS_Store
+Thumbs.db
